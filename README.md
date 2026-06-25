@@ -1,0 +1,1 @@
+# blanc-notes-privacy
